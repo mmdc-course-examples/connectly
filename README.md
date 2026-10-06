@@ -1,6 +1,6 @@
 # Connectly
 
-Connectly is a basic social media web application used as the common base project for Integration and Platform Technologies (IPT).
+Connectly is a basic social media web application used as the common base project for Integrative Programming and Technologies (IPT).
 
 The application is already functional at the start of the course. During IPT, you will continue working with Connectly as you apply system integration concepts and extend its capabilities.
 
